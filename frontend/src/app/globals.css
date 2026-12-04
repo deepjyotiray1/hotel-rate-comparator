@@ -1,0 +1,145 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #1d2733;
+  background: #f5f7fa;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+.page {
+  min-height: 100vh;
+  padding: 3rem 1rem;
+}
+
+.search-panel {
+  width: min(100%, 38rem);
+  margin: 0 auto;
+  padding: 2rem;
+  border: 1px solid #dfe5ec;
+  border-radius: 0.75rem;
+  background: #fff;
+}
+
+.search-panel h1 {
+  margin-top: 0;
+}
+
+.search-form {
+  display: grid;
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+
+.search-form label,
+.demo-controls label {
+  display: grid;
+  gap: 0.4rem;
+  font-weight: 600;
+}
+
+.search-form input,
+.search-form select {
+  width: 100%;
+  padding: 0.65rem;
+  border: 1px solid #aeb9c6;
+  border-radius: 0.35rem;
+}
+
+.demo-controls {
+  display: grid;
+  gap: 1rem;
+  margin: 0;
+  padding: 1rem;
+  border: 1px solid #dfe5ec;
+  border-radius: 0.5rem;
+}
+
+.demo-controls legend {
+  padding: 0 0.35rem;
+  font-weight: 600;
+}
+
+.supplier-controls {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.supplier-controls > div {
+  display: grid;
+  align-content: start;
+  gap: 0.75rem;
+}
+
+.supplier-controls h2 {
+  margin: 0;
+  font-size: 1rem;
+}
+
+.demo-note {
+  margin: 0;
+  color: #475467;
+  font-size: 0.9rem;
+}
+
+.form-actions {
+  display: flex;
+  gap: 0.75rem;
+  margin-top: 0.25rem;
+}
+
+.form-actions button {
+  padding: 0.65rem 1rem;
+  border: 0;
+  border-radius: 0.35rem;
+  color: #fff;
+  background: #155eef;
+  cursor: pointer;
+}
+
+.form-actions button:disabled {
+  opacity: 0.65;
+  cursor: wait;
+}
+
+.form-actions .cancel-button {
+  color: #1d2733;
+  background: #e8edf3;
+}
+
+.error-message {
+  color: #b42318;
+}
+
+.status-message {
+  color: #475467;
+}
+
+.result-card {
+  margin-top: 1.5rem;
+  padding: 1rem;
+  border-radius: 0.5rem;
+  background: #f0f7ff;
+}
+
+.result-card h2 {
+  margin-top: 0;
+}
+
+@media (max-width: 34rem) {
+  .search-panel {
+    padding: 1.25rem;
+  }
+
+  .supplier-controls {
+    grid-template-columns: 1fr;
+  }
+}

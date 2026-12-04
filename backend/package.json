@@ -1,0 +1,33 @@
+{
+  "name": "hotel-rate-comparator-backend",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev:suppliers": "ts-node-dev --respawn --transpile-only src/suppliers/index.ts",
+    "dev:worker": "ts-node-dev --respawn --transpile-only src/worker.ts",
+    "dev:server": "ts-node-dev --respawn --transpile-only src/server.ts",
+    "test": "node --experimental-vm-modules ./node_modules/jest/bin/jest.js --passWithNoTests",
+    "build": "tsc -p tsconfig.json"
+  },
+  "dependencies": {
+    "@temporalio/client": "latest",
+    "@temporalio/common": "^1.27.0",
+    "@temporalio/worker": "latest",
+    "@temporalio/workflow": "latest",
+    "cors": "^2.8.6",
+    "express": "latest"
+  },
+  "devDependencies": {
+    "@temporalio/testing": "^1.27.0",
+    "@types/cors": "^2.8.19",
+    "@types/express": "latest",
+    "@types/jest": "latest",
+    "@types/node": "latest",
+    "@types/supertest": "^7.2.1",
+    "jest": "latest",
+    "supertest": "^7.3.2",
+    "ts-jest": "latest",
+    "ts-node-dev": "latest",
+    "typescript": "latest"
+  }
+}
